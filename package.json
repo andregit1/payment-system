@@ -7,9 +7,9 @@
     "npm": ">=10.8.1"
   },
   "scripts": {
-    "build": "tsc",
-    "start": "tsc && node ./build/app.js",
-    "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
+    "build": "node init && tsc",
+    "start": "node init && tsc && node ./build/app.js",
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/app.ts",
     "test": "echo \"Error: no test specified\" && exit 1",
     "docker:build": "docker compose build",
     "docker:up": "docker compose up",
@@ -30,6 +30,7 @@
     "dotenv": "^16.4.5",
     "fastify": "^4.28.1",
     "node-cron": "^3.0.3",
+    "node-fetch": "^3.3.2",
     "prisma": "^5.18.0",
     "supertokens-node": "^20.0.2"
   },
